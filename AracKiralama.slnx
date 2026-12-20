@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AracKiralama.Business/AracKiralama.Business.csproj" />
+  <Project Path="AracKiralama.DataAccess/AracKiralama.DataAccess.csproj" />
+  <Project Path="AracKiralama.Entities/AracKiralama.Entities.csproj" />
+  <Project Path="AracKiralama.UI/AracKiralama.UI.csproj" />
+</Solution>

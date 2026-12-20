@@ -1,0 +1,5 @@
+Dersler       : Nesneye Dayalı Programlama II & Görsel Programlama ve Uygulamaları II
+Proje Adı     : Araç Kiralama Sistemi (Windows Forms + EF Core + SQL Server)
+Öğrenci No    : 250757105
+Ad Soyad      : İbrahim Kalafat
+Bölüm         : Bilgisayar Programcılığı
